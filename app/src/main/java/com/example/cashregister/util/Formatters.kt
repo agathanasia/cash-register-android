@@ -7,3 +7,5 @@ fun Long.formatRub(): String {
     val formatter = NumberFormat.getIntegerInstance(Locale.forLanguageTag("ru-RU"))
     return "${formatter.format(this)} ₽"
 }
+
+fun Int.formatRub(): String = this.toLong().formatRub()
